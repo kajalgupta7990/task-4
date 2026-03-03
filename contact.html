@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2 class="logo">ByteCraft</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+</nav>
+</header>
+
+<section>
+<h2>Contact Me</h2>
+
+<form onsubmit="return validateForm()">
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send</button>
+</form>
+
+<h3>My Location</h3>
+
+<iframe 
+src="https://www.google.com/maps?q=Ahmedabad&output=embed"
+width="100%" height="300" style="border:0;">
+</iframe>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

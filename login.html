@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* Extra styling for login page */
+.auth-wrapper{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-box{
+    width:350px;
+    padding:40px;
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    text-align:center;
+}
+
+.auth-box h2{
+    margin-bottom:20px;
+}
+
+.auth-box input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+.auth-box button{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    background:#00c6ff;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.auth-box button:hover{
+    opacity:0.9;
+}
+
+.show-pass{
+    font-size:14px;
+    cursor:pointer;
+    color:#00c6ff;
+    margin-top:5px;
+}
+
+.back-link{
+    margin-top:15px;
+    display:block;
+    color:white;
+    text-decoration:none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="auth-wrapper">
+
+    <div class="auth-box">
+        <h2>Login</h2>
+
+        <form onsubmit="return loginUser()">
+            <input type="email" id="loginEmail" placeholder="Enter Email" required>
+            <input type="password" id="loginPass" placeholder="Enter Password" required>
+
+            <span class="show-pass" onclick="togglePassword()">Show Password</span>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <a href="signup.html" class="back-link">Don't have account? Signup</a>
+        <a href="index.html" class="back-link">⬅ Back to Home</a>
+    </div>
+
+</div>
+
+<script>
+
+// Show / Hide Password
+function togglePassword(){
+    let pass = document.getElementById("loginPass");
+    pass.type = pass.type === "password" ? "text" : "password";
+}
+
+// Login Function
+function loginUser(){
+    let email = document.getElementById("loginEmail").value;
+    let pass = document.getElementById("loginPass").value;
+
+    let storedEmail = localStorage.getItem("userEmail");
+    let storedPass = localStorage.getItem("userPass");
+
+    if(email === storedEmail && pass === storedPass){
+        alert("Login Successful!");
+        window.location.href = "index.html";
+    } else {
+        alert("Invalid Email or Password!");
+    }
+
+    return false;
+}
+
+</script>
+
+</body>
+</html>

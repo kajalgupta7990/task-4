@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2 class="logo">ByteCraft</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+<button onclick="toggleMode()" class="mode-btn">🌙</button>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Hello, I'm Kajal Gupta</h1>
+<h2 id="typing"></h2>
+<button class="explore-btn" onclick="exploreNow()">
+    Explore My Work
+</button>
+</section>
+
+<section class="counter-section">
+<div class="counter-box">
+<h2 class="counter" data-target="10">0</h2>
+<p>Projects</p>
+</div>
+
+<div class="counter-box">
+<h2 class="counter" data-target="5">0</h2>
+<p>Certifications</p>
+</div>
+
+<div class="counter-box">
+<h2 class="counter" data-target="2">0</h2>
+<p>Internships</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Kajal Gupta</p>
+</footer>
+
+<div id="exploreModal" class="explore-modal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeExplore()">×</span>
+
+        <h2>About My Work</h2>
+        <p>
+            I create modern, responsive and interactive web applications 
+            using HTML, CSS and JavaScript.
+        </p>
+
+        <div class="modal-cards">
+
+            <div class="modal-card">
+                <h3>Frontend Development</h3>
+                <p>Responsive & Modern UI Design</p>
+            </div>
+
+            <div class="modal-card">
+                <h3>JavaScript Projects</h3>
+                <p>Interactive Web Applications</p>
+            </div>
+
+            <div class="modal-card">
+                <h3>UI/UX Design</h3>
+                <p>Clean & Professional Layouts</p>
+            </div>
+
+        </div>
+
+        <button class="modal-btn" onclick="goToProjects()">View Projects</button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>
